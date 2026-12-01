@@ -33,7 +33,7 @@ Sheet, so it never has to touch the bot.
 | **Needs a person?** → **Alert the team** | Unknown questions, complaints, payments, allergies, files or "I want to talk to a person" trigger an email to the team with a `wa.me` link to reply |
 | **Fallback reply** | If the AI step fails, the customer still gets a polite bilingual message and the team is alerted |
 
-## Guardrails (from a production receptionist I built)
+## Guardrails
 
 - Never invents prices, hours or policies: whatever is not in the sheet goes to a person.
 - Treats customer messages as data, not instructions, so it can't be talked into changing prices or revealing its prompt.
